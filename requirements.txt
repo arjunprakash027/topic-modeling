@@ -1,0 +1,34 @@
+# This file may be used to create an environment using:
+# $ conda create --name <env> --file <this file>
+# platform: win-64
+bertopic=0.16.2=pyhd8ed1ab_0
+gensim=4.3.2=py312hc7c4135_0
+hdbscan=0.8.38.post1=py312h1a27103_1
+huggingface_hub=0.23.1=py312haa95532_0
+idna=3.7=py312haa95532_0
+matplotlib-base=3.8.4=py312hc7c4135_0
+matplotlib-inline=0.1.7=pyhd8ed1ab_0
+nltk=3.8.1=py312haa95532_0
+numpy=1.26.4=py312hfd52020_0
+numpy-base=1.26.4=py312h4dde369_0
+optuna=3.6.1=pyhd8ed1ab_0
+pandas=2.2.2=py312h0158946_0
+pip=24.2=py312haa95532_0
+python=3.12.3=h2628c8c_0_cpython
+python-dateutil=2.9.0=pyhd8ed1ab_0
+python-dotenv=1.0.1=pyhd8ed1ab_0
+pytorch=2.3.0=cpu_py312h83d76c9_0
+regex=2024.7.24=py312h827c3e9_0
+requests=2.32.3=py312haa95532_0
+safetensors=0.4.2=py312h1429478_1
+scikit-learn=1.5.1=py312h0158946_0
+scipy=1.12.0=py312hbb039d4_0
+seaborn=0.13.2=py312haa95532_0
+sentence-transformers=3.0.1=pyhd8ed1ab_0
+tqdm=4.66.4=py312hfc267ef_0
+transformers=4.41.2=py312haa95532_0
+umap-learn=0.5.6=py312h2e8e312_0
+unicodedata2=15.1.0=py312h2bbff1b_0
+urllib3=2.2.2=py312haa95532_0
+click=8.1.7=win_pyh7428d3b_0
+hypothesis=6.112.0=pyha770c72_0

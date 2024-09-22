@@ -1,0 +1,6 @@
+**/__pycache__/
+**/.pytest_cache/
+**/.vscode/
+**/out.csv
+**/embedding_mod.pt
+**/topic_model.pkl

@@ -1,0 +1,37 @@
+name: Run Tests
+
+# on:
+#   push:
+#     branches:
+#       - main
+#       - arjun
+#   pull_request:
+#     branches:
+#       - main
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Check out repository
+      uses: actions/checkout@v2
+
+    - name: Set up Python
+      uses: actions/setup-python@v2
+      with:
+        python-version: '3.11'
+
+    - name: Install Anaconda
+      run: |
+        wget https://repo.anaconda.com/archive/Anaconda3-2021.11-Linux-x86_64.sh -O anaconda.sh
+        bash anaconda.sh -b -p $HOME/anaconda
+        echo "$HOME/anaconda/bin" >> $GITHUB_PATH
+
+    - name: Install dependencies
+      run: |
+        conda install --file requirements.txt
+
+    - name: Run tests
+      run: |
+        pytest .\topic_model\tests.py
